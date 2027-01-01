@@ -1,6 +1,6 @@
 cask "antify" do
-  version "0.0.103"
-  sha256 "c24a73b4cd646ebdebcc3639085f646b9e09816e985f5c45c587ce7c1d55c393"
+  version "0.0.104"
+  sha256 "5d444f171251d69b0accd864825e4b91bdd5b96ce7625068557056d735b61ac9"
 
   url "https://r2.antifyapp.com/releases/v#{version}/Antify.dmg"
   name "Antify"
